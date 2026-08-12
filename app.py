@@ -4,6 +4,7 @@ from fulfilment import create_app
 
 
 app = create_app()
+application = app  # gunicorn in render.yaml is configured as `app:application`
 
 
 if __name__ == "__main__":
